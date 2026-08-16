@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fioru Portofolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+    <main>
+      <div id="hero-container"></div>
+      <div id="about-container"></div>
+      <div id="projects-container"></div>
+      <div id="projects-video-container"></div>
+      <div id="projects-desain-container"></div>
+      <div id="projects-web-container"></div>
+      <!-- Tombol Pindah ke Halaman Semua Karya -->
+      <div class="see-all-container" style="text-align: center; margin: 40px 0">
+        <a
+          href="all-projects.html"
+          class="btn-see-all"
+          style="
+            padding: 12px 28px;
+            background: #6c63ff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+          "
+        >
+          Load More Projects
+        </a>
+      </div>
+      <div id="skills-container"></div>
+      <div id="footer-container"></div>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-box">
+        <div class="modal-top">
+          <button class="modal-nav" id="modalPrev">&larr; Previous</button>
+          <span id="modalCounter"></span>
+          <button class="modal-nav" id="modalNext">Next &rarr;</button>
+          <button class="modal-close" id="modalClose">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-img-wrap" id="modalImgWrap">
+            <img src="" alt="" id="modalImg" />
+            <div id="modalVideo" class="modal-video-wrapper"></div>
+          </div>
+
+          <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+
+            <div class="modal-meta">
+              <div>
+                <span class="meta-label">Category</span>
+                <span id="modalCategory"></span>
+              </div>
+              <div>
+                <span class="meta-label">Date</span>
+                <span id="modalDate"></span>
+              </div>
+            </div>
+
+            <div class="modal-tags" id="modalTags"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
